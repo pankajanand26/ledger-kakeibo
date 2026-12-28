@@ -1,0 +1,45 @@
+# Build outputs & generated artifacts
+build/
+**/build/
+out/
+dist/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.idsig
+res.zip
+sources.txt
+
+# Signing keys & secrets (NEVER commit)
+*.jks
+*.keystore
+*.p12
+*.pem
+google-services.json
+.env
+.env.*
+
+# Gradle & Android Studio
+.gradle/
+**/.gradle/
+local.properties
+**/local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+lint-results*.html
+lint-results*.xml
+
+# Editor & OS junk
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+*.log
+*.tmp
